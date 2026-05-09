@@ -30,3 +30,11 @@ Description: An administrator logs into the web dashboard to announce an urgent 
 
 Frontend (Admin/Teacher): Web-based dashboard for secure data entry.
 Backend & Database: FastAPI, Flaskpython, PostgreSQL, Server Supabase
+
+ 👥 The Team
+| Name | Role | Primary Responsibility |
+| YON Simida | Owner | Project Manager |
+| PHOUNG CHAN phattra | Software Developer | Bot Logic and API Integration |
+| RATHANA Kongchhun | Web Developer | Database Query Integration with Supabase server |
+| VUTH Vatana | QA / Tester | Build Web Dashboard system |
+| CHAK Kongkea | UX/UI Desgin | Planning, Wiki, and Issues |
