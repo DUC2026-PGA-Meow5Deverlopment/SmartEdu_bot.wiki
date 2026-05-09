@@ -2,7 +2,9 @@
 
 🔗 Project Navigation
 Live Bot: [t.me/smarteduTechCam_bot](https://t.me/smarteduTechCam_bot)
+
 Project Management: https://github.com/orgs/DUC2026-PGA-Meow5Deverlopment/projects/1/views/1
+
 Full Documentation: https://github.com/DUC2026-PGA-Meow5Deverlopment/SmartEdu_bot/wiki/_new
 
 🛠 Technical Summary
@@ -34,8 +36,13 @@ Backend & Database: FastAPI, Flaskpython, PostgreSQL, Server Supabase
  👥 The Team
 
 | Name | Role | Primary Responsibility |
+
 | YON Simida | Owner | Project Manager |
+
 | PHOUNG CHAN phattra | Software Developer | Bot Logic and API Integration |
+
 | RATHANA Kongchhun | Web Developer | Database Query Integration with Supabase server |
+
 | VUTH Vatana | QA / Tester | Build Web Dashboard system |
+
 | CHAK Kongkea | UX/UI Desgin | Planning, Wiki, and Issues |
