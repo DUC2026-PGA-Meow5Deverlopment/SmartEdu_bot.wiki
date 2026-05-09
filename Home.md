@@ -9,4 +9,24 @@ Full Documentation: https://github.com/DUC2026-PGA-Meow5Deverlopment/SmartEdu_bo
 Language: Python
 Database: PostgreSQL
 Mockup Scenario: Interactive Homework Retrieval via Telegram
-                 - Teacher Assign : Teacher can 
+
+1. Scenario: Teacher Assigns Homework
+
+Description: The teacher logs into the school's secure web dashboard. They select their designated class from a menu, type the daily assignments into a streamlined form, and submit it. The system securely saves this data to the central database, making it immediately available for bot retrieval.
+
+2. Scenario: Parent Retrieves Homework
+
+Description: A parent opens the bot and interacts with a "Homework" menu. The bot asks for the student's class code, scans the database, and instantly replies with a clean, formatted list of the homework the teacher just submitted.
+
+3. Scenario: Parent Checks Holiday Schedule
+
+Description: A parent taps an "Upcoming Holidays" button within the bot interface. The bot queries the school's digital calendar in the database and automatically replies with the date, duration, and reason for the next scheduled school closure.
+
+4. Scenario: Admin Triggers Broadcast Notification
+
+Description: An administrator logs into the web dashboard to announce an urgent update (e.g., a sudden weather closure). They draft the message in the portal and hit send. The backend system pushes this alert through the bot directly to all subscribed parents simultaneously.
+
+++ Technical Architecture Note for Documentation:
+
+Frontend (Admin/Teacher): Web-based dashboard for secure data entry.
+Backend & Database: FastAPI, Flaskpython, PostgreSQL, Server Supabase
