@@ -32,6 +32,7 @@ Frontend (Admin/Teacher): Web-based dashboard for secure data entry.
 Backend & Database: FastAPI, Flaskpython, PostgreSQL, Server Supabase
 
  👥 The Team
+
 | Name | Role | Primary Responsibility |
 | YON Simida | Owner | Project Manager |
 | PHOUNG CHAN phattra | Software Developer | Bot Logic and API Integration |
