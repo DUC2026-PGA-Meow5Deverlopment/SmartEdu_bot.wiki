@@ -21,7 +21,7 @@ Describe the specific "pain point" your chosen SME faces. Why do they need a Tel
 * **Measurable:** How will we know it works? (e.g., handles 10 concurrent users).
 
 * **Achievable:** Can we build this in 7 remaining weeks?
- * * yes i can.
+  ** yes i can.
 * **Relevant:** Does it solve the SME's actual problem?
 
 
