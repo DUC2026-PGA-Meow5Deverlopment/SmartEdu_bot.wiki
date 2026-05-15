@@ -22,7 +22,7 @@ Describe the specific "pain point" your chosen SME faces. Why do they need a Tel
 
 * **Achievable:** Can we build this in 7 remaining weeks?
 
-  ** yes i can.
+  * yes i can.
 
 * **Relevant:** Does it solve the SME's actual problem?
 
