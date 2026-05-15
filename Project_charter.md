@@ -14,14 +14,16 @@ Describe the specific "pain point" your chosen SME faces. Why do they need a Tel
 ## 2. Project Objectives (SMART)
 * **Specific:** What exactly will the bot do?
 
-* * Deliver Homework Instantly
-* * Answer Schedule Questions
-* * Send Urgent Alerts
+1. Deliver Homework Instantly
+2. Answer Schedule Questions
+3. Send Urgent Alerts
 
 * **Measurable:** How will we know it works? (e.g., handles 10 concurrent users).
 
 * **Achievable:** Can we build this in 7 remaining weeks?
+
   ** yes i can.
+
 * **Relevant:** Does it solve the SME's actual problem?
 
 
