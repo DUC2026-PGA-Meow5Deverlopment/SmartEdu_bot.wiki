@@ -12,6 +12,7 @@
     * Rathana Kongchhun to link the first 3 Issues to the Project Board.
 
 ## Week 6: 16/05/2026 - Meeting Minutes Log
+
 Week 6: Meeting Minutes Log
 Pull Code and Connect Bot: Download the latest code and link it directly to the bot.
 Update Bot for 24/7 Uptime: Ensure the bot stays online 24/7 for users and optimize it for faster response times.
