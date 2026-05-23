@@ -18,5 +18,5 @@ Pull Code and Connect Bot: Download the latest code and link it directly to the 
 Update Bot for 24/7 Uptime: Ensure the bot stays online 24/7 for users and optimize it for faster response times.
 Migrate Database to Supabase: Move and fully complete the database setup inside Supabase.
 Update Parent Alerts: Add a feature to send notifications and reminders to parents about homework, holidays, and other updates.
----
+
 *(Add new entries at the top of this page every week)*
