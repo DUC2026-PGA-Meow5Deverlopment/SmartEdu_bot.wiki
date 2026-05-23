@@ -1,5 +1,5 @@
 # Software Requirements Specification (SRS)
-**Project Name:** School Telegram Bot Notification System  
+**Project Name:** EDU Tech  
 **Date:** May 23, 2026  
 **Document Version:** v1.0  
 
