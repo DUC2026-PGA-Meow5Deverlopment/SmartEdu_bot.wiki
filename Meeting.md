@@ -20,3 +20,6 @@ Migrate Database to Supabase: Move and fully complete the database setup inside 
 Update Parent Alerts: Add a feature to send notifications and reminders to parents about homework, holidays, and other updates.
 
 *(Add new entries at the top of this page every week)*
+
+## Week 7: 23/05/2026 - Meeting Minutes Log
+Discussion the Software Requirements Specification.
