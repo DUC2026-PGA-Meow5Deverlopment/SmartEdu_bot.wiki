@@ -23,3 +23,15 @@ Update Parent Alerts: Add a feature to send notifications and reminders to paren
 
 ## Week 7: 23/05/2026 - Meeting Minutes Log
 Discussion the Software Requirements Specification.
+
+## Week 8:30/05/2026 - Meeting Minutes Log
+Week 8: 30/05/2026 - Meeting Minutes Log
+Attending: YON Simida, PHOUNG CHAN phattra, Rathana Kongchhun, VUTH Vatana, CHAK Kongkea
+Status: Technical Checkpoint & Milestone Finalization
+Decisions Made:
+Architecture Documentation: Finalized the Physical ERD and committed it to the GitHub Wiki.
+Schema Verification: Moved the definitive schema.sql to the src/models/ directory for automated repository verification.
+Demo Strategy: Confirmed the /view_catalog command is operational and pulls live data from the product table.
+Action Items:
+All Members: Perform a final audit of the GitHub Project Board to ensure all tasks are linked to individual developer assignments and moved to the "Done" column.
+CHAK Kongkea: Verify that the schema.sql file content matches the Physical ERD displayed on the Wiki.
