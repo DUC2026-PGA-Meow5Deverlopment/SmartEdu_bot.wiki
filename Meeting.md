@@ -36,7 +36,7 @@ Action Items:
 All Members: Perform a final audit of the GitHub Project Board to ensure all tasks are linked to individual developer assignments and moved to the "Done" column.
 CHAK Kongkea: Verify that the schema.sql file content matches the Physical ERD displayed on the Wiki.
 
-Week 9: 06/06/2026 - Meeting Minutes Log
+##Week 9: 06/06/2026 - Meeting Minutes Log
 Attending: YON Simida, PHOUNG CHAN phattra, Rathana Kongchhun, VUTH Vatana, CHAK Kongkea
 Status: Bot Code Clean-up & Refactoring
 Decisions Made:
