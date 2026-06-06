@@ -35,3 +35,17 @@ Demo Strategy: Confirmed the /view_catalog command is operational and pulls live
 Action Items:
 All Members: Perform a final audit of the GitHub Project Board to ensure all tasks are linked to individual developer assignments and moved to the "Done" column.
 CHAK Kongkea: Verify that the schema.sql file content matches the Physical ERD displayed on the Wiki.
+
+Week 9: 06/06/2026 - Meeting Minutes Log
+Attending: YON Simida, PHOUNG CHAN phattra, Rathana Kongchhun, VUTH Vatana, CHAK Kongkea
+Status: Bot Code Clean-up & Refactoring
+Decisions Made:
+Move Bot Files: Moved the bot folder from /bot to /src to make the project cleaner.
+Separate Code Responsibilities:
+/src/handlers/ will only handle Telegram messages and menus.
+/src/services/ (api_service.py) will handle all API connections using httpx.
+Fix Background Thread: Updated backend/main.py to start the bot from its new location so it stays online 24/7.
+Network Protection: Added 8s/15s timeouts and error handling so the bot doesn't crash if the backend server goes down.
+Action Items:
+CHAK Kongkea: Set up the new /src folder structure and write the safe api_service.py code.
+All Members: Update your local code to import files from /src instead of /bot.
